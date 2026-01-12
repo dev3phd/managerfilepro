@@ -1,0 +1,17 @@
+{
+    "Media - Foto": [".jpg", ".jpeg", ".png", ".gif", ".webp", ".bmp", ".ico", ".tiff", ".heic"],
+    "Media - Video": [".mp4", ".mkv", ".mov", ".avi", ".wmv", ".flv", ".webm", ".m4v", ".3gp"],
+    "Media - Audio": [".mp3", ".wav", ".flac", ".m4a", ".aac", ".ogg", ".wma"],
+    "Dokumen - Office": [".xlsx", ".xls", ".csv", ".ods", ".doc", ".docx", ".rtf", ".odt", ".pptx", ".ppt", ".key", ".txt"],
+    "Dokumen - Ebook": [".pdf", ".epub", ".mobi"],
+    "Aplikasi - Mobile": [".apk", ".xapk", ".obb", ".ipa"],
+    "Aplikasi - PC": [".exe", ".msi", ".bat", ".cmd", ".sh", ".bin", ".dmg", ".pkg"],
+    "Arsip & Kompresi": [".zip", ".rar", ".7z", ".tar", ".gz", ".iso", ".img"],
+    "Desain & Vector": [".psd", ".ai", ".cdr", ".svg", ".eps", ".indd", ".raw"],
+    "Development & Code": [".py", ".html", ".css", ".js", ".php", ".sql", ".json", ".java", ".cpp", ".c", ".rb", ".go", ".ts"],
+
+    "__SYSTEM__": "Config Sistem",
+    "App_Indicators": ["bin", "data", "assets", "lib", "conf", "resources", "system", "logs", "build", "dist", "node_modules"],
+    "App_Extensions": [".app", ".bundle", ".framework", ".plugin", ".game", ".software"],
+    "Empty_Ignore": ["Thumbs.db", "desktop.ini", ".DS_Store", "icon.png"]
+}
